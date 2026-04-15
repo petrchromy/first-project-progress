@@ -1,0 +1,30 @@
+---
+layout: layouts/base.njk
+title: Eleventy demo - Kontakt
+permalink: /contact/index.html
+cards:
+  - title: Adresa
+    text: Tohle je jedna contact-card komponenta použitá uvnitř stránky Kontakt.
+  - title: Telefon
+    text: Komponenta je napsaná jednou a stránka si ji jen několikrát vloží.
+  - title: Otevírací doba
+    text: Přesně tímhle si v praxi zkoušíš layouty, partials a opakované bloky.
+---
+<section class="page-intro">
+    <div class="container">
+        <h1>Kontakt</h1>
+        <p>
+            Tohle je další page template. Layout je stejný, mění se jen obsah uvnitř main.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="card-grid card-grid--3">
+            {% for card in cards %}
+                {% include "components/contact-card.njk" %}
+            {% endfor %}
+        </div>
+    </div>
+</section>

@@ -1,0 +1,62 @@
+/***** Reviews page *****/
+
+.reviews-page .references {
+    background: linear-gradient($color-reviews-start, $color-reviews-end), url(../images/pizza.jpg);
+    background-size: cover;
+    width: 100%;
+
+    .heading-main h2 {
+        color: $color-highlight;
+        padding-top: $space-md;
+    }
+
+    h2:after {
+        width: 250px;
+        border-color: $color-highlight;
+    }
+}
+
+.reviews-page .customer-references {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-2xl;
+    color: $color-highlight-text;
+    font-size: 20px;
+    padding: 0 $space-xl;
+    font-style: italic;
+}
+
+.reviews-page .customer-references .col {
+    width: 100%;
+    max-width: 800px;
+    margin-left: 0;
+    float: none;
+}
+
+.reviews-page .photo-name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: $space-md;
+    margin-bottom: $space-4xl;
+    font-size: 20px;
+
+    p {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: $space-xxs;
+        text-align: center;
+        font-style: normal;
+    }
+
+    img {
+        width: 70px;
+        height: 70px;
+        border-radius: $radius-round;
+        border: 1px solid $color-photo-border;
+    }
+}

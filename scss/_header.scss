@@ -1,0 +1,90 @@
+/***** Shared navigation and header *****/
+
+.nav-background {
+    position: fixed;
+    width: 100%;
+    height: 160px;
+    background-color: $color-black-overlay;
+    z-index: 50;
+    border-bottom: $color-gold-border solid 2px;
+}
+
+.mobile-nav-icon {
+    float: right;
+    margin-top: 35px;
+    margin-right: 15px;
+    display: none;
+}
+
+header {
+    background: linear-gradient($color-header-start, $color-header-end), url(../images/pizza.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+#logo img {
+    width: 500px;
+    position: absolute;
+    top: 180px;
+    left: 15%;
+}
+
+nav {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    min-width: 0;
+    position: static;
+    margin: 0;
+    margin-top: 10px;
+    margin-right: $space-md;
+    white-space: nowrap;
+
+    ul {
+        position: fixed;
+        margin-left: 25%;
+        margin-top: $space-3xl;
+        z-index: 100;
+
+        li {
+            display: inline-block;
+            margin-left: $space-xl;
+
+            a {
+                &:link,
+                &:visited {
+                    color: $color-white;
+                    text-decoration: none;
+                    font-size: 30px;
+                    border-bottom: 2px solid transparent;
+                    transition: all 0.3s ease;
+                }
+
+                &:hover {
+                    border-bottom: 2px solid $color-accent-hover-border;
+                    color: $color-accent-hover;
+                }
+
+                &:active {
+                    color: $color-accent-muted;
+                }
+            }
+        }
+    }
+}
+
+.header-text {
+    position: absolute;
+    top: 850px;
+    left: 15%;
+
+    h1 {
+        margin-bottom: $space-md;
+        color: $color-white;
+        font-size: 50px;
+        text-transform: uppercase;
+        letter-spacing: 2.2px;
+        word-spacing: 3.5px;
+    }
+}

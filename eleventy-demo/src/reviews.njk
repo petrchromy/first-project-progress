@@ -1,0 +1,33 @@
+---
+layout: layouts/base.njk
+title: Eleventy demo - Recenze
+permalink: /reviews/index.html
+reviews:
+  - name: Jana Nováková
+    text: Na reviews stránce je použitá stejná review-card komponenta znovu.
+    image: /assets/jana.svg
+  - name: Petr Svoboda
+    text: Rozdíl není v komponentě, ale v tom, kolikrát ji stránka vykreslí.
+    image: /assets/petr.svg
+  - name: Eva Králová
+    text: Přesně tady je krásně vidět rozdíl mezi page template a component.
+    image: /assets/eva.svg
+---
+<section class="page-intro">
+    <div class="container">
+        <h1>Recenze</h1>
+        <p>
+            Tahle stránka používá stejný layout a stejnou review-card komponentu jako homepage, jen víckrát.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="card-grid card-grid--3">
+            {% for review in reviews %}
+                {% include "components/review-card.njk" %}
+            {% endfor %}
+        </div>
+    </div>
+</section>

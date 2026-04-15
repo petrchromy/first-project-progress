@@ -1,0 +1,47 @@
+<!-- Page template: contact page -->
+<!-- includes: partials/header.html -->
+
+<div class="header-text">
+    <a href="index.html" class="btn-full">Zpět na úvodní stránku</a>
+</div>
+
+<main>
+    <section id="kontakt" class="contact-form row">
+        <div class="heading-main">
+            <h2>Objednejte si pizzu</h2>
+        </div>
+
+        <div class="contact-cta">
+            <p>
+                Objednejte si pizzu dle vaší chuti nebo se zeptejte na cokoliv jineho a rádi vam odpovíme.
+            </p>
+
+            <button type="button" class="btn-full contact-open-button"> Objednat si
+            </button>
+        </div>
+    </section>
+
+    <section class="contact-details row">
+        <div class="contact-details__grid">
+            <!-- includes: components/contact-card.html x4 -->
+        </div>
+    </section>
+
+    <div class="contact-model" aria-hidden="true">
+        <div class="contact-model__backdrop"></div>
+        <div class="contact-model__dialog" role="dialog" aria-modal="true">
+            <button type="button" class="contact-model__close" aria-label="Zavrit formular">x</button>
+            <h2>Objednejte si pizzu</h2>
+            <p>Ozveme se vám co nejdříve zpět.</p>
+
+            <form action="#" class="contact-form-modal">
+                <input type="text" name="name" placeholder="Vase jmeno" required>
+                <input type="email" name="email" placeholder="Vas e-mail" required>
+                <textarea name="message" placeholder="Vase zprava" required></textarea>
+                <button type="submit">Odeslat</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<!-- includes: partials/footer.html -->

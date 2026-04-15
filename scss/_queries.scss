@@ -1,0 +1,120 @@
+/* Queries for responsive design */
+
+@media only screen and (max-width: $breakpoint-mobile) {
+   
+    /***** Shared mobile navigation *****/
+
+    .nav-background {
+        height: 120px;
+    }
+
+    .mobile-nav-back {
+        min-height: 350px;
+        height: auto;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        z-index: 50;
+        background-color: $color-mobile-backdrop;
+        border-bottom: $color-gold-border solid 2px;
+        display: none;
+    }
+
+    .mobile-nav-icon {
+        display: inline-block;
+        z-index: 100;
+        position: fixed;
+        right: 2%;
+    }
+
+    nav ul {
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        margin-top: 0;
+        padding-top: 48px;
+        padding-left: 0;
+        padding-right: 0;
+        text-align: center;
+        display: none;
+    }
+
+    nav ul li {
+        display: block;
+        margin-left: 0;
+        padding-bottom: 25px;
+    }
+
+    /***** Homepage header mobile *****/
+
+    .homepage.subpage header {
+        height: 500px;
+    }
+
+    .homepage .header-text {
+        width: 100%;
+        text-align: center;
+        transform: translate(0%, 0%);
+        left: 0;
+        top: 200px;
+        padding: 0 $space-lg;
+    }
+
+    .homepage #logo img {
+        display: block;
+        width: 150px;
+        align-items: center;
+        top: 150px;
+    }
+
+    .homepage .header-text h1 {
+        text-align: center;
+        padding-bottom: $space-xl;
+        font-size: 30px;
+    }
+
+    .heading-main h2 {
+        font-size: 30px;
+    }
+
+    .homepage .header-text .btn-full {
+        display: block;
+        text-align: center;
+        width: fit-content;
+        margin: 0 auto 16px;
+        font-size: 15px;
+    }
+
+    .homepage .header-text .btn-empty {
+        display: block;
+        text-align: center;
+        width: fit-content;
+        margin: 0 auto;
+        font-size: 15px;
+    }
+
+    /***** Shared reviews mobile *****/
+
+    .customer-references {
+        flex-direction: column;
+        gap: $space-lg;
+    }
+
+    .customer-references > .col {
+        width: 100% !important;
+        margin-left: 0 !important;
+        float: none;
+    }
+
+    .customer-references p {
+        text-align: center;
+        margin-left: 10%;
+        margin-right: 10%;
+        font-size: small;
+    }
+}

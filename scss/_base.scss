@@ -1,0 +1,116 @@
+/***** Reset *****/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/***** Reusable *****/
+
+.row {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.heading-main h2 {
+    text-align: center;
+    margin: $space-3xl 0;
+    margin-top: 120px;
+    font-size: 50px;
+    color: $color-accent;
+
+    &:after {
+        content: "";
+        display: block;
+        width: 250px;
+        height: 3px;
+        border-bottom: 2px solid $color-accent;
+        margin: $space-xxs auto;
+        border-radius: $radius-heading-line;
+    }
+}
+
+.btn-full {
+    @include button-base;
+    color: $color-white;
+    background-color: $color-accent;
+    border: 3px solid $color-accent-border;
+    margin-right: $space-5xl;
+
+    &:hover {
+        background-color: transparent;
+        color: $color-accent;
+        border-color: $color-accent;
+    }
+
+    &:active {
+        color: $color-accent-active;
+    }
+}
+
+.btn-empty {
+    @include button-base;
+    color: $color-white;
+    background-color: transparent;
+    border: 3px solid $color-accent-border;
+    margin-right: $space-5xl;
+
+    &:hover {
+        background-color: $color-accent;
+        color: $color-white;
+        border-color: $color-accent-strong;
+    }
+
+    &:active {
+        color: $color-accent-active;
+    }
+}
+
+.stop-float {
+    clear: both;
+}
+
+/***** Footer *****/
+
+.footer {
+    background-color: $color-accent;
+    color: $color-white;
+    text-align: center;
+    padding: $space-xl 0;
+    font-size: 18px;
+    margin-top: $space-4xl;
+}
+
+.social-media {
+    display: flex;
+    justify-content: center;
+    gap: $space-2xl;
+    margin-top: $space-md;
+    margin-bottom: $space-xl;
+
+    img:hover {
+        color: $color-white;
+        transform: scale(1.15);
+        transition: transform 0.5s ease, opacity 0.8s ease;
+    }
+}
+
+@media only screen and (max-width: $breakpoint-mobile) {
+
+    .footer {
+        font-size: 10px;
+        padding: 0;
+        padding-bottom: 5px;
+        margin-top: $space-md;
+    }
+
+    .social-media {
+        gap: 0;
+    }
+
+    .social-media img {
+        width: 40%;
+    }
+}

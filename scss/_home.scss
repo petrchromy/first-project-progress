@@ -1,0 +1,229 @@
+/***** Homepage sections *****/
+
+.pizza-example img {
+    width: 97%;
+    border-radius: $radius-medium;
+    margin-left: $space-xxs;
+    box-shadow: 4px 6px 20px $color-shadow-soft;
+}
+
+.our-pizza img {
+    width: 100%;
+    margin-left: $space-xxs;
+    border-radius: $radius-medium;
+    box-shadow: 4px 6px 20px $color-shadow-soft;
+}
+
+.text-pizza {
+    margin-bottom: $space-3xl;
+    margin-left: $space-xl;
+
+    p {
+        color: $color-accent-dark;
+        margin-left: $space-4xl;
+        padding-top: 15px;
+        font-size: clamp(16px, 1.1vw + 0.75rem, 22px);
+    }
+
+    div {
+        width: 50px;
+        height: 50px;
+        border: $color-accent-muted solid 2px;
+        border-radius: $radius-round;
+        text-align: center;
+        padding: 15px 0;
+        float: left;
+    }
+}
+
+.references {
+    background: linear-gradient($color-references-start, $color-references-end), url(../images/pizza.jpg);
+    background-size: cover;
+    width: 100%;
+    background-attachment: fixed;
+
+    .heading-main h2 {
+        color: $color-highlight;
+        padding-top: $space-md;
+    }
+
+    h2:after {
+        width: 250px;
+        border-color: $color-highlight;
+    }
+}
+
+.customer-references {
+    display: flex;
+    color: $color-highlight-text;
+    font-size: 20px;
+    padding: 0 $space-xl;
+    gap: $space-4xl;
+    font-style: italic;
+}
+
+.photo-name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: $space-md;
+    margin-bottom: $space-4xl;
+    font-size: 20px;
+
+    p {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: $space-xxs;
+        text-align: center;
+        font-style: normal;
+    }
+
+    img {
+        width: 70px;
+        height: 70px;
+        border-radius: $radius-round;
+    }
+}
+
+.references-more {
+    font-style: normal;
+    text-align: center;
+
+    .btn-full {
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+.lightbox {
+    top: 50% !important;
+    transform: translateY(-50%);
+}
+
+.photo-gallery h2:after {
+    width: 250px;
+    border-color: $color-accent;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-sm;
+    margin: 0 $space-xl;
+    margin-bottom: 150px;
+}
+
+.photo-segment {
+    display: flex;
+    justify-content: center;
+    gap: $space-sm;
+    width: 100%;
+}
+
+.photo-segment--gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 950px;
+}
+
+.photo-segment li {
+    list-style-type: none;
+    border-radius: $radius-medium;
+    overflow: hidden;
+    width: 300px;
+}
+
+.photo-segment img {
+    display: block;
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+    opacity: 0.4;
+    transform: scale(2.0);
+
+    &:hover {
+        opacity: 1;
+        transition: transform 0.5s ease, opacity 0.5s ease;
+    }
+}
+
+@media only screen and (max-width: $breakpoint-mobile) {
+
+/***** Pizza examples *****/
+
+    .pizza-example {
+        margin-bottom: 100px;
+    }
+
+    .pizza-example .span-1-of-2 {
+        float: none;
+        transform: translate(0%, 0%);
+        width: 50%;
+    }
+
+    .pizza-example .span-1-of-2:first-child {
+        margin: 0 auto 12px;
+    }
+
+    .pizza-example .span-1-of-2:last-child {
+        margin: 0 auto;
+    }
+
+/***** Our pizza *****/
+
+    .our-pizza-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .our-pizza-content .col.span-1-of-2 {
+        width: 96% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        margin-top: $space-xxs;
+        text-align: center;
+    }
+
+    .our-pizza img {
+        display: block;
+        width: 50%;
+        margin-left: 26%;
+    }
+
+    .text-pizza {
+        margin-left: 23%;
+        margin-right: 20%;
+        text-align: center;
+    }
+
+    .text-pizza p {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .text-pizza .number {
+        margin: 0 auto 12px;
+        float: none;
+        margin-top: $space-xl;
+    }
+
+    .photo-segment--gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 640px;
+    }
+
+    .photo-segment--gallery li {
+        width: 100%;
+        margin: 0;
+    }
+
+    .photo-segment--gallery img {
+        width: 100%;
+    }
+}

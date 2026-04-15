@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>PIZZA-ESto</title>
+    <link rel="icon" type="image/x-icon" href="images/favicona.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/grid.css">
+    <link rel="stylesheet" href="css/lightbox.min.css">
+    <script src="js/lightbox-plus-jquery.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</head>
+<body class="homepage subpage">
+
+    <header>
+        <div class="nav-background"></div>
+
+        <div class="nav-bar row">
+            <a href="index.html" class="subpage-logo" aria-label="Zpět na hlavní stránku">
+                <img src="images/pizza_logo.png" alt="pizza logo">
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#" class="jq--scroll-our-pizza">Naše pizza</a></li>
+                    <li><a href="#" class="jq--scroll-about-us">O naší pizze</a></li>
+                    <li><a href="#" class="jq--scroll-references">Reference</a></li>
+                    <li><a href="#" class="jq--scroll-gallery">Galerie</a></li>
+                    <li><a href="contact.html" >Kontakt</a></li>
+                </ul>
+
+                <div class="mobile-nav-back"></div>
+                <a class="mobile-nav-icon jq--nav-icon">
+                    <img src="images/hamburger.png" alt="">
+                </a>
+            </nav>
+        </div>
+
+        <div class="header-text">
+            <h1>Roztančíme vaše chuťové buňky</h1>
+            <a href="contact.html" class="btn-full">Objednejte si PIZZU</a>
+            <a href="#" class="btn-empty jq--scroll-button-second">Prohlédněte si nabídku</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="nase-pizza" class="about-us row">
+            <div class="heading-main">
+                <h2>Naše pizza</h2>
+            </div>
+            <div class="pizza-example">
+                <div class="col span-1-of-2">
+                    <img src="images/pizza5.jpg" alt="pizza example">
+                </div>
+                <div class="col span-1-of-2">
+                    <img src="images/pizza3.jpg" alt="pizza example">
+                </div>
+            </div>
+        </section>
+
+        <section id="o-nasi-pizze" class="our-pizza row">
+            <div class="heading-main">
+                <h2>O naší pizze</h2>
+            </div>
+            <div class="our-pizza-content">
+                <div class="col span-1-of-2">
+                    <img src="images/pizza6.jpg" alt="pizza example">
+                </div>
+                <div class="col span-1-of-2">
+                    <div class="text-pizza stop-float">
+                        <div class="number">1</div>
+                        <p>Naše pizzy jsou dělané z prvotřídních surovin a připravuje je náš tým zkušených kuchařů.</p>
+                    </div>
+                    <div class="text-pizza stop-float">
+                        <div class="number">2</div>
+                        <p>Naše pizzy jsou dělané z prvotřídních surovin a připravuje je náš tým zkušených kuchařů.</p>
+                    </div>
+                    <div class="text-pizza stop-float">
+                        <div class="number">3</div>
+                        <p>Naše pizzy jsou dělané z prvotřídních surovin a připravuje je náš tým zkušených kuchařů.</p>
+                    </div>
+                    <div class="text-pizza stop-float">
+                        <div class="number">4</div>
+                        <p>Naše pizzy jsou dělané z prvotřídních surovin a připravuje je náš tým zkušených kuchařů.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reference" class="references row">
+            <div class="heading-main">
+                <h2>Co o nás řekli zákazníci</h2>
+            </div>
+            <div class="customer-references row">
+                <div class="col span-1-of-2" data-one-reference>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nostrum, iusto repellendus, voluptatum doloremque dolore dolorum necessitatibus corrupti laboriosam excepturi iste culpa maxime consequuntur quas quia. Explicabo, voluptatem sit? Enim, aliquid?</p>
+                    <div class="photo-name">
+                        <img src="images/Jana.jpg" alt="Jana">
+                        <p>Jana Nováková</p>
+                    </div>
+                </div>
+
+                <div class="col span-1-of-2" data-one-reference>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nostrum, iusto repellendus, voluptatum doloremque dolore dolorum necessitatibus corrupti laboriosam excepturi iste culpa maxime consequuntur quas quia. Explicabo, voluptatem sit? Enim, aliquid?</p>
+                    <div class="photo-name">
+                        <img src="images/Petr.jpg" alt="Petr">
+                        <p>Petr Svoboda</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="references-more">
+                <a href="reviews.html" class="btn-full">Zobrazit další recenze</a>
+            </div>
+        </section>
+
+        <section id="galerie" class="photo-gallery row jq--scroll-gallery">
+            <div class="heading-main">
+                <h2>Co u nás můžete ochutnat</h2>
+            </div>
+            <div class="gallery">
+                <ul class="photo-segment photo-segment--gallery">
+                    <li class="col span-1-of-3"><a href="images/pizza1.jpg" data-lightbox="mygallery" data-title="Pizza1"><img src="images/pizza1.jpg" alt="pizza example"></a></li>
+                    <li class="col span-1-of-3"><a href="images/pizza2.jpg" data-lightbox="mygallery" data-title="Pizza2"><img src="images/pizza2.jpg" alt="pizza example"></a></li>
+                    <li class="col span-1-of-3"><a href="images/pizza3.jpg" data-lightbox="mygallery" data-title="Pizza3"><img src="images/pizza3.jpg" alt="pizza example"></a></li>
+                    <li class="col span-1-of-3"><a href="images/pizza4.jpg" data-lightbox="mygallery" data-title="Pizza4"><img src="images/pizza4.jpg" alt="pizza example"></a></li>
+                    <li class="col span-1-of-3"><a href="images/pizza5.jpg" data-lightbox="mygallery" data-title="Pizza5"><img src="images/pizza5.jpg" alt="pizza example"></a></li>
+                    <li class="col span-1-of-3"><a href="images/pizza6.jpg" data-lightbox="mygallery" data-title="Pizza6"><img src="images/pizza6.jpg" alt="pizza example"></a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="row">
+            <div class="social-media">
+                <p><a href="mailto:bouncedeal@gmail.com" target="_blank"><img src="images/mail-icon.png" alt="Gmail"></a></p>
+                <p><a href="https://www.facebook.com" target="_blank"><img src="images/fb-icon.png" alt="Facebook" width="26"></a></p>
+                <p><a href="https://www.instagram.com" target="_blank"><img src="images/ig-icon.png" alt="Instagram" width="48"></a></p>
+            </div>
+            <p>&copy; 2026 Pizza Company. Všechna práva vyhrazena.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+

@@ -1,0 +1,35 @@
+---
+layout: layouts/base.njk
+title: Eleventy demo - Domů
+reviews:
+  - name: Jana Nováková
+    text: Tohle je jedna review-card komponenta použitá na homepage.
+    image: /assets/jana.svg
+  - name: Petr Svoboda
+    text: Stejná komponenta se může na jiné stránce použít klidně šestkrát.
+    image: /assets/petr.svg
+---
+<section class="hero">
+    <div class="container">
+        <h1>Eleventy homepage</h1>
+        <p>
+            Tohle je page template. Sdílí layout, header i footer, ale má vlastní obsah.
+        </p>
+
+        <div class="button-row">
+            <a href="/contact/" class="button button--primary">Kontakt</a>
+            <a href="/reviews/" class="button button--secondary">Recenze</a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Reference na homepage</h2>
+        <div class="card-grid card-grid--2">
+            {% for review in reviews %}
+                {% include "components/review-card.njk" %}
+            {% endfor %}
+        </div>
+    </div>
+</section>

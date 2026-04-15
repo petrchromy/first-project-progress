@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>PIZZA-ESto</title>
+    <link rel="icon" type="image/x-icon" href="images/favicona.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/grid.css">
+    <link rel="stylesheet" href="css/lightbox.min.css">
+    <script src="js/lightbox-plus-jquery.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</head>
+<body class="contact-page subpage">
+
+    <header>
+        <div class="nav-background"></div>
+
+        <div class="nav-bar row">
+            <a href="index.html" class="subpage-logo">
+                <img src="images/pizza_logo.png" alt="pizza logo">
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html#nase-pizza">Naše pizza</a></li>
+                    <li><a href="index.html#o-nasi-pizze">O naší pizze</a></li>
+                    <li><a href="index.html#reference">Reference</a></li>
+                    <li><a href="index.html#galerie">Galerie</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+
+                <div class="mobile-nav-back"></div>
+                <a class="mobile-nav-icon jq--nav-icon">
+                    <img src="images/hamburger.png" alt="">
+                </a>
+            </nav>
+        </div>
+
+        <div class="header-text">
+            <a href="index.html" class="btn-full">zpět na úvodní stránku</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="kontakt" class="contact-form row jq--scroll-contact">
+            <div class="heading-main">
+                <h2>Objednejte si pizzu</h2>
+            </div>
+            <div class="contact-cta">
+                <p>Objednejte si pizzu dle vaší chuti nebo se zeptejte na cokoliv jiného a rádi vám odpovíme!</p>
+                <button type="button" class="btn-full contact-open-button jq--open-contact-model">OBJEDNAT SI</button>
+            </div>
+        </section>
+
+        <section class="contact-details row">
+            <div class="contact-details__grid">
+                <article class="contact-details__card">
+                    <h3>Kde nás najdete</h3>
+                    <p>PIZZA-ESto</p>
+                    <p>Hlavní 128</p>
+                    <p>543 01 Nové Město</p>
+                </article>
+
+                <article class="contact-details__card">
+                    <h3>Rozvoz pizzy</h3>
+                    <p>Rozvážíme každý den od 11:00 do 22:00.</p>
+                    <p>Po městě doručujeme obvykle do 45 minut, okolí do 60 minut.</p>
+                    <p>Při objednávce nad 399 Kč máte dovoz po městě zdarma.</p>
+                </article>
+
+                <article class="contact-details__card">
+                    <h3>Objednávky a informace</h3>
+                    <p>Telefonické objednávky přijímáme na čísle <a href="tel:+420999999999">+420 999 999 999</a>.</p>
+                    <p>Objednávky do 10 minut před zavírací dobou potvrzujeme podle aktuální vytíženosti kuchyně.</p>
+                </article>
+
+                <article class="contact-details__card">
+                    <h3>Otevírací doba</h3>
+                    <p>Po - Čt: 11:00 - 22:00</p>
+                    <p>Pá - So: 11:00 - 23:00</p>
+                    <p>Ne: 12:00 - 21:00</p>
+                </article>
+            </div>
+        </section>
+
+        <div class="contact-model" aria-hidden="true">
+            <div class="contact-model__backdrop jq--close-contact-model"></div>
+            <div class="contact-model__dialog" role="dialog" aria-modal="true" aria-labelledby="contact-model-title">
+                <button type="button" class="contact-model__close jq--close-contact-model" aria-label="Zavřít formulář">×</button>
+                <h2 id="contact-model-title">Objednejte si PIZZU</h2>
+                <p>Ozveme se vám co nejdříve zpět.</p>
+                <form action="#" class="contact-form-modal">
+                    <input type="text" name="name" id="name" placeholder="Vaše jméno" required>
+                    <input type="email" name="email" id="email" placeholder="Váš e-mail" required>
+                    <textarea name="message" id="message" placeholder="Vaše zpráva" required></textarea>
+                    <button type="submit">Odeslat</button>
+                </form>
+                <p class="contact-model__phone">Nebo volejte na telefonní číslo <a href="tel:+420999999999">+420 999 999 999</a>.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="row">
+            <div class="social-media">
+                <p><a href="mailto:bouncedeal@gmail.com" target="_blank"><img src="images/mail-icon.png" alt="Gmail"></a></p>
+                <p><a href="https://www.facebook.com" target="_blank"><img src="images/fb-icon.png" alt="Facebook" width="26"></a></p>
+                <p><a href="https://www.instagram.com" target="_blank"><img src="images/ig-icon.png" alt="Instagram" width="48"></a></p>
+            </div>
+            <p>&copy; 2026 Pizza Company. Všechna práva vyhrazena.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
